@@ -14,7 +14,7 @@ To deal with these five I've got the current algorithm:
 - **Ticket Creation** - Each Friday I look over the program to spot any weaknesses that I haven't collected in tickets throughout the week. I also create tickets for whatever has come out of the Fishy Friday beyond what is already captured. After doing this I assign the next week's work.
 - **Work Assignment** - Each week should comprise some development of theory, and some development of toolkit or guidebook. The idea here is that the theory will provide a continuous stream of new toolkit requests which will in turn provide guidebook work. Beyond this I will also prioritize program development work in order to try to keep the program as well crystallized as possible at all times. 
 
-I'll be looking for weaknesses in my program according to the "How to Fail Cheaply" chapter of *How to Shoot for the Moon*. 
+I'll be looking for weaknesses in my program according to the "How to Fail Cheaply" chapter of [*How to Shoot for the Moon*](https://github.com/mgietzmann/moonshotbook). 
 
 # Lessons Learned
 
