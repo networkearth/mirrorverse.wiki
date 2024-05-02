@@ -26,6 +26,18 @@ At this point you may be wondering why we'd even bother with the notion of an "i
 
 So, with diffusers we get the advantages of an IBM in terms of simulation without the crazy costs in scale. 
 
+#### Hierarchy is Key
+
+So what, you may ask, happens if we want to know things at a lower level than our current diffuser? For example suppose my diffuser has the ability to model migratory patterns of salmon but I'm also interested in lower level patterns of abundance like habitat usage? As we've just pointed out modeling such things will get washed out at the migration level (we're assuming these things are at two different levels of emergence) so we don't want to include it in that model. Yet we still want to model it. 
+
+The key here is to recognize that we have two levels of a hierarchy and therefore will end up with two models. One DBM to manage higher level migratory patterns and one to deal with low level patterns such as habitat usage. So now, instead of building one IBM to rule them all we've got a hierarchy of DBMs managing each level of emergence. 
+
+What's really nice about this is that when we then want to go ahead and run simulations we'll actually have a reasonable degree of parallelism that just comes implicitly from our hierarchy itself - the higher level models feed into lower level models that can be run in parallel with one another and so on. 
+
+<img width="666" alt="Screenshot 2024-05-02 at 7 52 10 AM" src="https://github.com/networkearth/mirrorverse/assets/16074833/00aa0a31-f075-4640-8b86-6919fffc5d44">
+
+The other useful feature is that it gives us parallelism in terms of building these models in the first place. In theory each group can more or less focus on their own level of emergence allowing for these models to be built in parallel by several people all at the same time. 
+
 
 # Open Questions
 
