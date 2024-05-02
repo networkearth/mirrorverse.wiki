@@ -38,6 +38,43 @@ What's really nice about this is that when we then want to go ahead and run simu
 
 The other useful feature is that it gives us parallelism in terms of building these models in the first place. In theory each group can more or less focus on their own level of emergence allowing for these models to be built in parallel by several people all at the same time. 
 
+## Broad Scale Migratory Patterns
+
+### Effort is Required when Dealing with CWT
+
+One can use CWT data alone to determine the relative density of specific age+region cohorts of salmon as a function of space. This is because in any region you can sum up the catches of each cohort and compare them to one another. We'll call these relative densities $d_{r,c}$ where $r$ is a retrieval region and $c$ is a specific cohort. Obviously we have:
+
+$$\sum_c d_{r,c}=1 \enspace \forall \enspace r$$
+
+Now suppose we are interested in understanding not just the relative densities among cohorts per region but instead the proportions by which a specific cohort $c$ divvies itself up amongst regions. I.e. if $N_c$ represents the surviving population at the time of retrieval and $n_{r,c}$ is the number from cohort $c$ in region $r$ then we want the $\rho_{r,c}$ from the following:
+
+$$n_{r,c}=\rho_{r,c}N_c$$
+
+We can connect these back to our densities with:
+
+$$d_{r,c}=\frac{\rho_{r,c}N_c}{\sum_u \rho_{r,u}N_u} \rightarrow d_{r,c} \sum_u \rho_{r,u}N_u - \rho_{r,c}N_c=0$$
+
+However we can observe that $n_{r,c}$ will do us just as well because the ratios of these amongst regions will bring us back to the ratios of our $\rho_{r,c}$ which is really all we're after. So we have:
+
+$$d_{r,c} \sum_u n_{r,u} - n_{r,c}=0$$
+
+which is linear in $n_{r,c}$! At this point we might try to solve this system of equations to get our $n_{r,c}$ but we'd be in a spot of bother because there are actually fewer constraints than variables. If $R$ is the number of regions and $C$ the number of cohorts we obviously have $R \times C$ $n_{r,c}$'s but while we have $R \times C$ densities as well, for each region $r$ one of those densities is totally dependent on the others. So we actually have only $R \times (C-1)$ equations defining constraints. 
+
+So where is our flexibility showing up (given we'll have a group of solutions rather than a single solution). Well note that for any region $r$ given our system of equations will look like:
+
+$$d_{r,c} \sum_u n_{r,u} - n_{r,c}=0$$
+
+that if we take any solution $n_{r, u}$ for this region, we can multiply the $n_{r,u}$ by anything we like and still satisfy that constraint because the right hand side is zero. This means we have the freedom to choose a set of arbitrary constants $\alpha_r$ to multiply any solution by to get another, just as valid, solution. 
+
+And this means that when we go to take our ratios we'll end up with:
+
+$$\frac{\alpha_r n_{r,c}}{\alpha_s n_{s,c}}\approx \enspace ?$$
+
+I.e. we can make the ratios whatever we like! Short of it is that there's no way to know what the relative densities across regions *in cohort* are from just the densities per region *across cohorts*. We need some additional information to provide a series of $R$ additional constraints that will set the $\alpha_r$ to values that give us a solution that's meaningful. In otherwords we need at least $R$ estimates of abundance across all of these cohorts to get our answer. 
+
+To get large scale migration patterns from CWT we need effort data as well. 
+
+
 
 # Open Questions
 
