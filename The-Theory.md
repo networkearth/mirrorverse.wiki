@@ -74,7 +74,23 @@ I.e. we can make the ratios whatever we like! Short of it is that there's no way
 
 To get large scale migration patterns from CWT we need effort data as well. 
 
+## Fine Scale Habitat Use
 
+### Preference Modeling
+
+Our DBMs are based on odds modeling which, more or less, gives us a model of preference. However it gives us a model of preference *given* some set of decisions. This distinction is important because it means we're not assigning global value to anything, we're instead just asserting that if some set of options are available to you, here are the odds at which you'd pick them. 
+
+Now normally when thinking of modeling preferences, in my experience, we think about things more from the global perspective. For example with regards to habitat we might ask - what makes for good habitat and try to model that. The hope is that in so doing we can discover the places where a specific species is likely to more abundant (or identify areas they depend on for their abundance). However there's a catch here because there's a lot more going on when animals choose habitat than just the habitat itself. 
+
+To illustrate this suppose you have a some people living on one side of a mountain range. In all likelihood they will explore around on their side of the mountain and find a suitable area to build a village. However it's entirely possible that on the other side of the mountain is way better land. Yet because the mountain range is so daunting they'll never find that better area. Does that mean we should conclude the other side of the mountain is inhospitable? Not at all! It is indeed great land even though the "abundance" there is zero. Instead we should conclude that each side of the mountain represents a different "strata" even though the actual nature of the land may be quite similar. 
+
+The point here is that in understanding habitat use (or any situational covariate) one must remember that it's behavior driving choice not necessarily some global model of goodness - and that means modeling local decision making is going to be required to understand how "mountains" arise and separate otherwise similar looking strata. 
+
+To test this out I went and ahead and built a very simple single feature odds model for salmon distribution. The single feature was just elevation (or equivalently, depth). Then I was able to determine for each h3 cell what the likelihood of choosing each neighboring h3 cell was. This gave me a "movement probability" matrix. I then dropped a uniform distribution of "salmon" down across the h3 cells and repeatedly applied the movement probability matrix to arrive at a "stable" distribution. The following plot is the logarithm of abundance in each h3 cell that resulted for the cells I was looking at. 
+
+<img width="864" alt="Screenshot 2024-05-02 at 8 33 43 AM" src="https://github.com/networkearth/mirrorverse/assets/16074833/83922e99-4920-4811-a8cd-66b5db6b1b44">
+
+What's neat about this is that you can easily see this islands forming around interesting bathymetry. The gulfs between these islands are formed from very deep areas (which from the PSAT data I have salmon don't tend to prefer). Now do I expect loads of salmon far out west? Not necessarily, but what I do know is that if I were sampling this whole area I'd want to treat those islands as different strata even though there "habitat" has similar preference. There are "mountains" between and we have to recognize this if we want a reasonable abundance estimate. 
 
 # Open Questions
 
