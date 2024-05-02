@@ -31,6 +31,7 @@
 - **Behavior Optimization** - This is toolkit for using higher level behavior outcomes to fit DBM's through behavioral optimization - [Fishy Friday 2024 04 12](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_04_12.md#fitting-to-higher-level-data)
 - **Data Warehousing** - When there's a lot of data flying around, having a consistent way to warehouse it (and explore that warehouse) is of the utmost importance.
 - **Diagnostics for Training** - When building DBM's we need ways to easily diagnose what's going on and explore the data. 
+- **Auto Documentation** - IBM's (and by extension a DBM) can get really confusing. Let's auto document to help with that.
 
 #### Fitting DBM Based Simulations
 
