@@ -7,6 +7,14 @@
 - **Assessment of Abundance** - Unless you're actually going out and measuring the whole space, all assessments (I know about) effectively take some kind of simulation and fit the parameters of that simulation using whatever data is available. This would be another simulation that could go in the toolkit but what would be special about this one is it's relatively fine scale representation of both space and time as well as a built in prior hypothesis on species distribution. I can only imagine this would be helpful. 
 - **Knowledge Consolidation** - Because of how these things will get trained they should be able to take in many different kinds of data. As such these simulations will allow individual studies to (hopefully) become available to the process above in a direct, quantitative way. 
 
+## POC Example - Chinook Salmon Distribution Modeling
+
+### Hierarchy of Emergence
+
+- **Broad Scale Migration Patterns**: CWT Data + Effort Data used to build a DBM using behavior optimization as opposed to direct odds fitting.
+- **[Active] Fine Scale Habitat Use**: PSAT or Acoustic Data used to directly build an odds model. 
+- **Fine Scale Depth Occupancy**: PSAT data used to build an odds model.
+
 ## Toolkit
 
 ### Purposes
