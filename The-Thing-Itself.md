@@ -1,5 +1,9 @@
 # The Current Design
 
+## Broad "Mission"
+
+> To use behavioral data to inform generating distributions used for management decisions/modeling
+
 ## Use Cases
 
 - **Environmental Modeling** - Because we are using models that can be trained on environmental covariates and are specifically predicting emergent behavior we can use these kinds of models to predict what would happen under various environmental situations (think warming, changes to prey or predator abundance, or changes to habitat).
