@@ -92,6 +92,10 @@ To test this out I went and ahead and built a very simple single feature odds mo
 
 What's neat about this is that you can easily see this islands forming around interesting bathymetry. The gulfs between these islands are formed from very deep areas (which from the PSAT data I have salmon don't tend to prefer). Now do I expect loads of salmon far out west? Not necessarily, but what I do know is that if I were sampling this whole area I'd want to treat those islands as different strata even though there "habitat" has similar preference. There are "mountains" between and we have to recognize this if we want a reasonable abundance estimate. 
 
+### Stratification with Preference Modeling
+
+- https://github.com/networkearth/mirrorverse/blob/main/docs/studies/Stratification.html (you'll need to download and view in browser)
+
 # Open Questions
 
 - How are we going to add in multi-modalities?
