@@ -5,7 +5,7 @@
 - **Environmental Modeling** - Because we are using models that can be trained on environmental covariates and are specifically predicting emergent behavior we can use these kinds of models to predict what would happen under various environmental situations (think warming, changes to prey or predator abundance, or changes to habitat).
 - **Assessment of Management Changes** - Because we have an explicit simulation of a species (or species complex) we can simply try out new management paradigms in simulation. Want to setup a marine preserve? You could do it in sim. Want to change timing of fishing? Do it in sim. This should allow for a lot of experimentation to take place before trying anything in the real world. 
 - **Assessment of Abundance** - Unless you're actually going out and measuring the whole space, all assessments (I know about) effectively take some kind of simulation and fit the parameters of that simulation using whatever data is available. This would be another simulation that could go in the toolkit but what would be special about this one is it's relatively fine scale representation of both space and time as well as a built in prior hypothesis on species distribution. I can only imagine this would be helpful. 
-  - **Generating Strata** - [Local Behavior + Environment in Stratification](https://github.com/networkearth/mirrorverse/wiki/The-Theory#preference-modeling)
+  - **Generating Strata** - [Local Behavior + Environment in Stratification](https://github.com/networkearth/mirrorverse/wiki/The-Theory#stratification-with-preference-modeling)
 - **Knowledge Consolidation** - Because of how these things will get trained they should be able to take in many different kinds of data. As such these simulations will allow individual studies to (hopefully) become available to the process above in a direct, quantitative way. 
 
 ## POC Example - Chinook Salmon Distribution Modeling
@@ -13,7 +13,7 @@
 ### Hierarchy of Emergence
 
 - **Broad Scale Migration Patterns**: CWT Data + Effort Data used to build a DBM using behavior optimization as opposed to direct odds fitting.
-- **[Active] Fine Scale Habitat Use**: PSAT or Acoustic Data used to directly build an odds model. 
+- **[Active] Fine Scale Habitat Use**: PSAT or Acoustic Data used to directly build an odds model. https://github.com/networkearth/mirrorverse/wiki/The-Theory#stratification-with-preference-modeling
 - **Fine Scale Depth Occupancy**: PSAT data used to build an odds model.
 
 ## Toolkit
