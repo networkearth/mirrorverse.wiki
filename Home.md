@@ -26,6 +26,19 @@ Now there's trawl data out there, tagging data of various kinds, fisheries depen
 
 That, right there, is the dream that `mirrorverse` is. It is an attempt to push fisheries modeling further down the data volume pathway by finding techniques that allow us to build fine-grain spatio temporal models using as many kinds of data at once as possible. 
 
+# How Did We Get Here?
+
+1. I'd like to build toolkit to that empowers quantitative modeling in wildlife management.
+2. I realized that one piece of toolkit that seems to be rare/missing is the connection between behavioral data/science and management.
+3. However there are _a lot_ of questions that can be approached with such data and I know that good toolkit comes from both relevance but also synthesis (being able to reuse the same tools for many different questions). 
+4. Upon inspection I realized that the answers to these kinds of questions is also the information required to build a simulation. Reverse it and one quickly realizes a simulation would provide the answers to the questions. 
+
+**A focus on simulation provides a common goal and synthesis point.**
+
+**Keeping the related management questions at hand ensures the tooling is actually relevant to real world problems.**
+
+The goal then becomes to build toolkit around a spatio-temporal simulation.
+
 # What is `mirrorverse`?
 
 >`mirrorverse` is a toolkit for building multi-modal models that comes with a set of detailed directions for how to use those tools. 
