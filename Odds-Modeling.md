@@ -14,13 +14,41 @@ our goal is to approximate the function $F$ as well as we can.
 
 ## Why do Odds Modeling?
 
-### The Problem with Determinism 
+### Reasons to Predict Probabilities Instead of Outcomes
 
 #### Relaxing Detail
 
-#### Inherited Bias
+> **Principle of Covariate Relaxation:** Models that predict probability allow us to dig into covariates of behavior on an as needs basis. Models that predict outcomes force us to uncover most (if not all) covariates.
 
-### Variable Choices
+Suppose you grid out the world and then study the movement of a creature. What you discover is that ~60% of the time the creature stays in place and ~40% of the time it decides to move to an adjacent grid cell. If you were to build a standard model of this creature's behavior without knowing anything else what behavior would that model predict? It would _always_ predict that the creature would stay in place. This is because standard, deterministic models _have_ to make a decision and the most likely decision is stay-in-place. 
+
+Obviously in order to fix this you'll need to figure out what discriminates between the stay-in-place vs the move-about behavior. Suppose you discover it's based on the creature's mood. Then all of the sudden you also need to build a mood model. Perhaps you go out and collect data on moods and discover that your creature has three moods - scared, determined, and satisfied. What distinguishes between these? Perhaps it turns out to be some combination of how long ago the creature ate, its own metabolism, and whether there are predators around. 
+
+Well now you've got a whole new set of models to build! And you can see how this keeps on going and going and going until you have a totally unwieldy set of models, states, and simulations in front of you.
+
+Imagine instead of predicting the choice itself, you predicted its probability. Then your original model would predict 60% for stay-in-place and 40% for move-about. So right out of the gate instead of having a model that predicts entirely stationary creatures you'd have creatures that move about at roughly the right pace. You might still want to look into what discriminates between the two behaviors so you can be more precise about when movement actually happens but its not as if your simulation is totally useless until you uncover every hidden state out there. 
+
+#### Avoiding Inherent Bias
+
+> **Principle of Inherent Bias Avoidance**: Because deterministic models _have_ to make a choice and are never 100% accurate they _will_ lead to a bias away from the most common kinds of behavior. Probabilistic models can avoid this.
+
+Suppose I have two classes. For example fish-at-depth or fish-near-surface. And suppose in general fish-near-surface is more common at 70% of the observed time. The suppose I go ahead and train a model on a nice, class balanced, dataset with some useful covariates that allow me to predict each class correctly 90% of the time. When I scale my model up to the real data that'll mean that 10% of my fish-near-surface ($(1-0.9) \bullet 0.7 = 0.07$) get misclassified as fish-at-depth while 10% of my fish-near-depth ($(1-0.9) \bullet 0.3 = 0.03$) get misclassified as fish-near-surface. This will mean that in my predictions 59% ($0.9\bullet 0.7 - 0.07 + 0.03=0.59$) of my observations are classified as fish-at-surface and 41% are classified as fish-at-depth. That's a drop of more than 10% even though my accuracy was 90% for both classes!
+
+Just by having the model _have_ to choose a class prediction and the fact that those classes are not balanced in reality means we've pushed a bias into whatever analyses or simulations we may be doing. 
+
+However if we predict probabilities instead of outcomes this problem simply goes away. 
+
+### Reasons to Predict Odds Instead of Probabilities
+
+Predicting $P(\theta_{d,i})$ directly only makes sense if I can guarantee that for all choices $i$ in decision $d$: 
+
+$$\sum_i \hat{P}(\theta_{d,i}) = 1$$
+
+Otherwise I will have no choice but to regularize my probability with:
+
+$$\hat{P}(\theta_{d,i}) = \frac{\hat{P}(\theta_{d,i})}{\sum_k \hat{P}(\theta_{d,k})}$$
+
+At this point we're predicting a pseudo-probability that has little to no meaning as any for any set of non-zero constants $\alpha_d$,  $\alpha_d \hat{P}(\theta_{d,i})$ is a perfectly valid solution. $\psi_{d,i}$ requires the same regularization but enables direct interpretation of our predictions. Any two odds for can be brought together to understand the odds that one choice would be made as compared to another. 
 
 ## How Does One do Odds Modeling?
 
