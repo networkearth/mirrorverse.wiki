@@ -16,6 +16,10 @@ our goal is to approximate the function $F$ as well as we can.
 
 ### The Problem with Determinism 
 
+#### Relaxing Detail
+
+#### Inherited Bias
+
 ### Variable Choices
 
 ## How Does One do Odds Modeling?
