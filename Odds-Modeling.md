@@ -84,5 +84,93 @@ Given we don't want to over or under predict $\theta$ in any of our choices this
 
 Next note that if $\tilde{\psi}$ is low then the left side dominates and $\tilde{\psi}$ will be lifted. If $\tilde{\psi}$ is too high the opposite is true. Finally as we get closer to the "right" $\tilde{\psi}$ the balance will get closer and closer to zero allowing us to zone in on our answer. 
 
+## Avoiding Noise During Convergence
+
+Every model is prone to overfitting and this has some particular consquences when it comes to our convergence process. Specifically, imagine that during the first iteration our model overfits to a specific kind of noise that only it can pick up on given its input data. On the second iteration it will, once again pick up on that noise + the adjustment made. And so it will continue - in other words our odds for function will converge to the noisiness in the training data. 
+
+What this looks like in practice is very simple. Suppose you break your data into a test set and a validation set and then iterate as normal but only train on the training set as you do. Now as you iterate record the goodness of fit at each stage between the new odds for and the last suggested odds for. What you'll find is that with each iteration the training set gets better and better, and so does the validation set until suddenly the validation set measure starts sinking. This is because the model is now fitting to noise specific in the training data set. 
+
+How to get around this? Well remember that our model is effectively average out all of these adjuments according to the patterns in the features that it can find. So if there is noisiness in one dataset it is because it is picking up on something another dataset wouldn't. I.e. a model trained over the other dataset would wash out some of the noise from the former. So if we simple take a series of datasets and rotate through them as the training set as we look for convergence we'll avoid this converge-to-a-specific-dataset problem. 
+
+However at the end of the day even if our convergence is saved our odds model is not quite out of the woods. This is because at the end, once we've more or less established the utility function we want it will still have been trained on a specific dataset. And so in that last iteration it will have picked up some noise that makes it appear to have overfit. Not this overfitting is no longer getting accumulated upon through our iterations but it still represents noisiness we may not like. 
+
+But this is dealt with like in any other machine learning model - balance structure in your model with variance in your model to generate the results you want without seriously overfitting.
+
+## Checking for Convergence
+
+This is easy! One can either:
+
+1. Watch metrics of the pointwise differences between the utility functions created with each iteration. Or...
+2. Watch a performance metric like likelihood and stop when that metric has not been meaningfully changing. 
+
+## Why Typical Measures Don't Work - Likelihood
+
+Alright we've got a function $\psi = F(\theta)$. Now what? How do we tell models apart in terms of their performance? Well typically we'd use measures like accuracy or explained variance or mean absolute error or something like that. But these don't work particularly well for this kind of problem (indeed they can be absolutely misleading). To see why consider a simple example. 
+
+Suppose you have a situation where there are 5 options one of which happens 60% of the time while the other four happen 10% of the time each. And suppose for now that there are simply no features you could use (or have found) to discriminate beyond this. Therefore we know that our utility function will produce exactly these probabilities for each of the given options. 
+
+So for example, we can look at the mean error between the prediction (as a probability) and the actual results. For option 1 we have $0.6 \bullet 0.4 + 0.4 \bullet 0.6 = 0.48$. This is just the probability that we have a 1 in our actuals multipled by the error in that case (1 - 0.6) plus the probability that we have a 0 multiplied by the error in that case (0.4 - 0). The mean absolute error for our other four cases would be $0.1 \bullet 0.9 + 0.9 \bullet 0.1 = 0.18$. 
+
+Now suppose we have a model that simply predicts 1 everytime option 1 occurs and predicts 0 for everything else. In this case we'd have $0.6 \bullet 0 + 0.4 \bullet 1 = 0.4$ and $0.1 \bullet 1 + 0.9 \bullet 0 = 0.1$. So our overall mean absolute error has decreased! And this makes sense because if I'm going to _have_ to predict something I'm just going to predict the most likely case. 
+
+Most machine learning models think in this way (as we've discussed elsewhere). They try to think, what would be the best decision if I had to make a decision and the metrics used reflect this. Such metrics thus fail our unbiased predictions as being not optimal. We therefore have to choose something else.
+
+Thankfully the option for us is quite straightforward and well known. We simply want to know, given the odds model we have, how likely is the data we're evaluating over? If our odds model is giving more discriminatory and accurate probabilities it'll score higher. 
+
+So now our metric is:
+
+$$\prod_d P(\theta_{d,s})$$
+
+However this is going to work a lot better in log form:
+
+$$\sum_d \ln{P(\theta_{d,s})}$$
+
+And to make it more comparable across different datasets (as this is obviously cumulative at the moment):
+
+$$exp \left( \frac{1}{|d|}\sum_d \ln{P(\theta_{d,s})} \right)$$
+
+which is sort of akin to the "middle tendancy" of the probabilities predicted per outcome. 
+
+## Guassian v Odds Modeling
+
+So we are predicting eventually probabilities of outcomes instead the outcomes themselves. How does this differ from typical statistical modeling or Guassian processes? 
+
+For the first the difference is that at no point are we assuming anything about the underlying distribution. So while both models end up with a distribution, ours has its form learned rather than assumed and parametrized. 
+
+In terms of the contrast with Guassian processes, Guassian processes predict, given a set of features, a probability distribution of outcomes. We on the other hand take several different feature vectors, each representing a different potential outcome, and predict the probabilities of those. Two advantages are thus gained.
+
+1. We control the outcomes and therefore can model any combination of decisions we would like. For Gaussian processes to work we have to create a new feature that represents the continuum of our choices (which has a lot of implications on what those choices can look like).
+2. We can specify information per outcome. The only way to do this with our Guassian process is to create a single feature vector that has _all_ of our information smashed into across all of our options, _and_ that clearly has some kind of meaningful ordering to it. Enter the curse of dimensionality.
+
+## The Steps
+
+In building an odds model we must:
+
+1. Choose the folds of our training data that will be rotated through to ensure we don't converge noise into our odds for dataset that we're building.
+2. Run our convergence iterations until convergence is reached. 
+3. Record the in sample and out of sample value against a validation set.
+4. Repeat for several sets of hyper parameters until we get a good balance of overfitting/predictive power.
+
+## The Three Stooges 
+
+Overfitting can be solved with (roughly) three things:
+
+1. Adding more, independent, data.
+2. Increasing the bias in the model (hyper parameter tuning)
+3. Reducing the dimensionality of the data.
+4. Giving data that has clearer patterns in it. 
+
+
+All of these work to reduce the noise the model either has to work with or the flexibility the model has to remove that noise. 
+
+The last one is of particular importance. If you hand a model of sleep/wake patterns the hour of the day and the timezone, the model has to learn how hour and timezone turn into day and night. This, is generally more work and you might have additional noisiness in the data and you've got more dimensionality. So you're making life difficult for the model for no reason. If instead you do the preprocessing to give a good clear feature like daytime (True, False) at the start then you'll have fewer issues with this like overfitting. Understanding the "physics" of your problem, so to speak, can go a long way toward creating real predictive power. 
+
+From these we can think of three steps to use when fitting models:
+
+1. Gather as much data as possible.
+2. Create the best features you can.
+3. Reduce the dimensionality of the data.
+4. Hyper parameter tune aggressively.
+
 
 
