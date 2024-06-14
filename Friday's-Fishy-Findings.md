@@ -1,3 +1,4 @@
 ## June 2024
 
 - June 7: Draft of [proposal](https://github.com/networkearth/mirrorverse/blob/25813c3694829a82bbd11c8b0d0da77a1dbf2ade/proposal/Proposal.pdf) completed! 
+- June 14: Adding rigor to the odds modeling - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_06_14.md)
