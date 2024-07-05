@@ -4,3 +4,7 @@
 - June 14: Adding rigor to the odds modeling - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_06_14.md)
 - June 21: Switched to Deep Learning - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_06_21.md)
 - June 28: Using PySpark! - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_06_28.md)
+
+## July 2024
+
+- July 5: Been training Viasat folks in the UK so nothing new here this week.
