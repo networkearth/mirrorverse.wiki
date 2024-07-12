@@ -8,3 +8,4 @@
 ## July 2024
 
 - July 5: Been training Viasat folks in the UK so nothing new here this week.
+- July 12: Hyperparameter tuning and checkpointing the progress thus far - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_07_12.md)
