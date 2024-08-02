@@ -11,3 +11,7 @@
 - July 12: Hyperparameter tuning and checkpointing the progress thus far - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_07_12.md)
 - July 19: Orienting myself around what good management means - [Essay](https://github.com/networkearth/mirrorverse/blob/1d74d872e4e7fdeab25e5aa3e6d5fe821a72fc90/book/Perspectives%20on%20Stewardship.pdf)
 - July 26: Got an introduction to cybernetics and am using it to understand how to describe important properties of fisheries control systems - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_07_26.md)
+
+## August 2024
+
+- August 2: Continuing to learn about systems and systems design - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_08_02.md)
