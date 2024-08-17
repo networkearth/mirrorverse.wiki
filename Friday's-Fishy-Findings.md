@@ -16,4 +16,4 @@
 
 - August 2: Continuing to learn about systems and systems design - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_08_02.md)
 - August 9: Read through _Feedback Control of Dynamic Systems_ and wrote a section on understanding noise in systems - [Section](https://github.com/networkearth/mirrorverse/blob/f30ed8a474af2ce90023de14bd8fc2d54769af14/book/Perspectives%20on%20Stewardship.pdf)
-- August 16: Familiarizing myself with systems descriptions of ecosystems - [Details]
+- August 16: Familiarizing myself with systems descriptions of ecosystems - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_08_16.md)
