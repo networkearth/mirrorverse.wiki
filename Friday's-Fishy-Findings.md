@@ -19,3 +19,8 @@
 - August 16: Familiarizing myself with systems descriptions of ecosystems - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_08_16.md)
 - August 23: Read parts of _Complex Population Dynamics_ and _Resilience Thinking: Sustaining Ecosystems and People in a Changing World_ and I think I've finally got a guiding philosophy for management I can get behind - [A Systems Approach to Ecological Management](https://github.com/networkearth/mirrorverse/wiki/A-Systems-Approach-to-Ecological-Management). Had a great time tagging Chinook in Sand Point with Michael! Also came up with a base design for a database for all this stuff [Haven](https://github.com/networkearth/mirrorverse/wiki/Haven)
 - August 30: It was about time I setup a proper database. So I built [Haven](https://github.com/networkearth/haven?tab=readme-ov-file#haven) to allow anyone to setup a database in the cloud easily for themselves. Went through a few revisions and ended up with this very simple way of doing things. 
+
+## Currently in the Works
+
+- Indexing the data I've been using + the data I've been generating into Haven
+- Going to wrap back around to my code from the summer and see what I should clean up before re-engaging on the movement model
