@@ -23,6 +23,7 @@
 ## September 2024
 
 - September 6: [Glue is Awesome!](https://github.com/networkearth/mirrorverse/blob/e134222afee9778c0fc679d968c54bb543834b2e/docs/fishy_friday/2024_09_06.md)
+- September 13: Built a cli tool backed by AWS that can take any log-odds model dataset and parallelize the building and inferring of a log-odds model - [mimic](https://github.com/networkearth/mimic?tab=readme-ov-file#mimic). Given there were a lot of things to deploy to make this happen I also built a tool for making deployments as easy as writing config - [watercycle](https://github.com/networkearth/watercycle/tree/main?tab=readme-ov-file#watercycle)
 
 ## Currently in the Works
 
