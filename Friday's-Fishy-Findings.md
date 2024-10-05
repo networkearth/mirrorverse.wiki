@@ -27,7 +27,10 @@
 - September 20: Everything's pulled together - [Demo](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/Two%20Tricks%20and%20a%20Time%20Machine.pptx)
 - September 27: Committee meeting this week as well as updates to the [proposal](https://github.com/networkearth/mirrorverse/blob/c588fefaf96377859b9c035861f52427314cc76a/proposal/Proposal.pdf).
 
+## October 2024
+
+- October 4: Working on [wrangling copernicus data](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_04.md)
+
 ## Currently in the Works
 
-- Indexing the data I've been using + the data I've been generating into Haven
-- Going to wrap back around to my code from the summer and see what I should clean up before re-engaging on the movement model
+- Working on getting the environmental data that'll be needed for the movement models. 
