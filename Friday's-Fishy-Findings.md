@@ -30,6 +30,7 @@
 ## October 2024
 
 - October 4: Working on [wrangling copernicus data](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_04.md)
+- October 11: Setup the [scripting for pulling the copernicus data](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_11.md) and should have all the data up by the end of the weekend. 
 
 ## Currently in the Works
 
