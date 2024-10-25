@@ -32,6 +32,7 @@
 - October 4: Working on [wrangling copernicus data](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_04.md)
 - October 11: Setup the [scripting for pulling the copernicus data](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_11.md) and should have all the data up by the end of the weekend. 
 - October 18: My [EDA this week](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_18.md) has led me to the conclusion that a good starting model is one that just assumes salmon are driven by little more than their stomachs. 
+- October 25: Required some changes to `mimic` but ended up building the first movement model with mimic! - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_25.md)
 
 ## Currently in the Works
 
