@@ -34,6 +34,10 @@
 - October 18: My [EDA this week](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_18.md) has led me to the conclusion that a good starting model is one that just assumes salmon are driven by little more than their stomachs. 
 - October 25: Required some changes to `mimic` but ended up building the first movement model with mimic! - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_10_25.md)
 
+## November 2024
+
+- November 1: Got EMR Serverless setup for dealing with the large, custom workloads that are simulations - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_11_01.md)
+
 ## Currently in the Works
 
 - Decision Simulation Framework
