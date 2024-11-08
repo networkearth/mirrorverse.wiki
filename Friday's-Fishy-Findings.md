@@ -37,7 +37,8 @@
 ## November 2024
 
 - November 1: Got EMR Serverless setup for dealing with the large, custom workloads that are simulations - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_11_01.md)
+- November 8: Simulation is up and running and the feature builder is using the same code now too! - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_11_08.md)
 
 ## Currently in the Works
 
-- Decision Simulation Framework
+- Continuous model improvement
