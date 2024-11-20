@@ -38,7 +38,11 @@
 
 - November 1: Got EMR Serverless setup for dealing with the large, custom workloads that are simulations - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_11_01.md)
 - November 8: Simulation is up and running and the feature builder is using the same code now too! - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_11_08.md)
+- November 15: Focused on schoolwork this week. (Next few weeks are going to involve traveling and vacation so trying to get things finished up in advance)
 
 ## Currently in the Works
 
-- Continuous model improvement
+- Working toward answering the specific questions posed in the thesis proposal.
+- Eeking out whatever we can from the data we currently have.
+  - For each iteration show what we learned and how we got there in order to show this methodology works as an investigation mechanism. 
+- Understanding what we'd want next in terms of data.
