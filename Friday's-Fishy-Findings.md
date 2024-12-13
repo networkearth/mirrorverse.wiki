@@ -40,9 +40,10 @@
 - November 8: Simulation is up and running and the feature builder is using the same code now too! - [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_11_08.md)
 - November 15: Focused on schoolwork this week. (Next few weeks are going to involve traveling and vacation so trying to get things finished up in advance)
 
+## December 2024
+
+- December 13: Well... a lot of stuff... [Summary](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_12_13.md)
+
 ## Currently in the Works
 
-- Working toward answering the specific questions posed in the thesis proposal.
-- Eeking out whatever we can from the data we currently have.
-  - For each iteration show what we learned and how we got there in order to show this methodology works as an investigation mechanism. 
-- Understanding what we'd want next in terms of data.
+- Getting the kinks in the architecture and hyper-parameter tuning worked out for the movement model
