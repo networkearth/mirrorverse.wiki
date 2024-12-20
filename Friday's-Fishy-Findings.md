@@ -47,4 +47,4 @@
 
 ## Currently in the Works
 
-- Getting the kinks in the architecture and hyper-parameter tuning worked out for the movement model
+- Working out how to better describe results rather than just NLL and GMP
