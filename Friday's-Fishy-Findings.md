@@ -44,6 +44,7 @@
 
 - December 13: Well... a lot of stuff... [Summary](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_12_13.md)
 - December 20: Got through hyper-parameter tuning, found and fixed a whole bunch of bugs along the way, and started a whitepaper! [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_12_20.md)
+- December 27: Wrote a [manuscript](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf) of sorts to capture the technique. 
 
 ## Currently in the Works
 
