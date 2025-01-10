@@ -47,8 +47,9 @@
 - December 27: Wrote a [manuscript](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf) of sorts to capture the technique. 
 
 ## January 2025
+- January 3: Did a whole bunch of research on alternatives for tags and found [Icarus](https://www.icarus.mpg.de/28056/about-icarus)!
 - January 10: Implemented a [demo of an HMM for geolocation](https://github.com/networkearth/geolocator/blob/main/examples/flatland/Example.ipynb)!
 
 ## Currently in the Works
 
-- Working out how to better describe results rather than just NLL and GMP
+- Review!
