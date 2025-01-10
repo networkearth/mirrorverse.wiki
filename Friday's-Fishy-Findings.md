@@ -46,6 +46,9 @@
 - December 20: Got through hyper-parameter tuning, found and fixed a whole bunch of bugs along the way, and started a whitepaper! [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2024_12_20.md)
 - December 27: Wrote a [manuscript](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf) of sorts to capture the technique. 
 
+## January 2025
+- January 10: Implemented a [demo of an HMM for geolocation](https://github.com/networkearth/geolocator/blob/main/examples/flatland/Example.ipynb)!
+
 ## Currently in the Works
 
 - Working out how to better describe results rather than just NLL and GMP
