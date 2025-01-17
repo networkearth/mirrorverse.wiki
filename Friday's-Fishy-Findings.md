@@ -49,6 +49,7 @@
 ## January 2025
 - January 3: Did a whole bunch of research on alternatives for tags and found [Icarus](https://www.icarus.mpg.de/28056/about-icarus)!
 - January 10: Implemented a [demo of an HMM for geolocation](https://github.com/networkearth/geolocator/blob/main/examples/flatland/Example.ipynb)!
+- January 17: Had a review of and am working on the [paper](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf).
 
 ## Currently in the Works
 
