@@ -50,7 +50,8 @@
 - January 3: Did a whole bunch of research on alternatives for tags and found [Icarus](https://www.icarus.mpg.de/28056/about-icarus)!
 - January 10: Implemented a [demo of an HMM for geolocation](https://github.com/networkearth/geolocator/blob/main/examples/flatland/Example.ipynb)!
 - January 17: Had a review of and am working on the [paper](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf).
+- January 24: [Investigations](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2025_01_24.md) into genetics and seasonality features + a second version of the [manuscript](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf).
 
 ## Currently in the Works
 
-- Review!
+- Investigating "Winter" Features
