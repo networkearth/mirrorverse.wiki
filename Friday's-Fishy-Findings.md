@@ -51,6 +51,7 @@
 - January 10: Implemented a [demo of an HMM for geolocation](https://github.com/networkearth/geolocator/blob/main/examples/flatland/Example.ipynb)!
 - January 17: Had a review of and am working on the [paper](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf).
 - January 24: [Investigations](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2025_01_24.md) into genetics and seasonality features + a second version of the [manuscript](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf).
+- January 31: Kept on pushing the model until I ran out of ideas and then ran it through spark to see full scale diffusion. [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2025_01_31.md)
 
 ## Currently in the Works
 
