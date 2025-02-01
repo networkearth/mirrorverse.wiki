@@ -55,4 +55,4 @@
 
 ## Currently in the Works
 
-- Tying up the movement model so someone could replicate it and as an example of how to do "behavioral diffusion modeling" end to end. 
+- Tying up the movement model so someone could replicate it and as an example of how to do "behavioral diffusion modeling" end to end. The best ways to learn/teach are always through concrete examples.
