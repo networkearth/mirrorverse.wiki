@@ -53,6 +53,9 @@
 - January 24: [Investigations](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2025_01_24.md) into genetics and seasonality features + a second version of the [manuscript](https://github.com/networkearth/mimic/blob/main/docs/Paper.pdf).
 - January 31: Kept on pushing the model until I ran out of ideas and then ran it through spark to see full scale diffusion. [Details](https://github.com/networkearth/mirrorverse/blob/main/docs/fishy_friday/2025_01_31.md)
 
+## February 2025
+- February 7: Created an [aspirational operational model](https://github.com/networkearth/the_helm/wiki) for Network Earth and continued working on the [paper](https://github.com/networkearth/the_helm/blob/prob_model/bounties/1/Intro.docx).
+
 ## Currently in the Works
 
 - Tying up the movement model so someone could replicate it and as an example of how to do "behavioral diffusion modeling" end to end. The best ways to learn/teach are always through concrete examples.
