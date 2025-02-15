@@ -55,6 +55,7 @@
 
 ## February 2025
 - February 7: Created an [aspirational operational model](https://github.com/networkearth/the_helm/wiki) for Network Earth and continued working on the [paper](https://github.com/networkearth/the_helm/blob/prob_model/bounties/1/Intro.docx).
+- February 14: Motivation for a depth model - [intro](https://github.com/networkearth/the_helm/blob/prob_model/bounties/5/Intro.docx) - and started work on the model itself - [details](https://github.com/networkearth/mirrorverse/tree/main/models/depth_model_v2#week-of-february-14-2025)
 
 ## Currently in the Works
 
